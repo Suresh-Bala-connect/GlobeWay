@@ -1,0 +1,124 @@
+
+.booking_form {
+  width: 90%;
+  margin: 40px auto;
+  background-color: #a88c8c1f;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+  border-radius: 12px;
+  overflow: hidden;
+}
+.booking_sheet{
+    display: flex;
+    flex-wrap: wrap;
+    width: 90%;
+    margin: 20px 61px 30px 40px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    margin-top: 56px;
+    margin-left: 49px;
+    box-shadow: 0 9px 12px rgb(0 0 0 / 70%);
+}
+.booking_sheet_img_sec{
+      width: 41%;
+  padding: 20px;
+  margin-left: 11px;
+  /* background-color: #f9f9f9; */
+  /* border-right: 1px solid #ddd; */
+}
+.booking_sheet_img_sec h2 {
+  color: #2e8b57;
+  text-align: center;
+      margin-bottom: -28px;
+}
+.booking_sheet_img_sec img{
+   width: 100%;
+}
+.booking_sheet_form_sec{
+     width: 48%;
+  padding: 30px;
+  margin-top: 78px;
+}
+  .booking_sheet_form_sec h3 {
+  margin-bottom: 20px;
+  color: #007bff;
+          margin-left: 132px;
+    font-size: 29px;
+}
+.facelity ul {
+  padding-left: 20px;
+  margin: 0;
+}
+.poerty_para {
+    margin-top: -40px;
+}
+.poerty_para p {
+  font-style: italic;
+  margin-top: 15px;
+  color: #555;
+  margin-left: 52px;
+    /* background-color: #e9e5ea8a; */
+    text-align: center;
+}
+
+.tearm_cond {
+  margin-top: 20px;
+}
+.tearm_cond h2 {
+  color: #cc0000;
+  margin-bottom: 10px;
+}
+
+.tearm_cond p {
+  font-size: 16px;
+  color: #444;
+  line-height: 1.5;
+}
+
+.facelity li {
+  line-height: 1.6;
+}
+.form{
+    width: 50%;
+    margin-left: 89px;
+}
+label{
+    margin-left: 111px;
+    line-height: 2;
+    font-weight: 500;
+    color: #d4471a;
+}
+input{
+    width: 300px;
+    height: 25px;
+     border: none;
+    border-bottom: 2px solid #4CAF50;
+    outline: none;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 14px;
+  transition: border-color 0.3s;
+}
+input:focus {
+  border-color: #007bff;
+}
+
+ button{
+    /* flex: 1; */
+    background-color: #4CAF50;
+    color: white;
+    padding: 14px 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+        margin-left: 149px;
+    width: 200px;
+    margin-top: 30px;
+}
+button.logout {
+    background-color: #f44336;
+}
+button.logout:hover {
+    background-color: #d32f2f;
+}

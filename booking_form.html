@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking Details Form</title>
+    <link rel="stylesheet" href="css/booking_form.css">
+    <script src ="js/ticket_book.js"></script>
+    <script src="js/sheet.js"></script>
+
+</head>
+<body>
+    <div class="main_container">
+        <div class="booking_form">
+            <div class="booking_sheet">
+                <div class="booking_sheet_img_sec">
+                    <h2>Your Almost Done!</h2>
+                    <img src="img/ticket.png">
+                    <!-- <div class="facelity">
+                        <h3>Facilities:</h3>
+                    <li>Comfortable Pushback Seats</li>
+                    <li>Charging Point</li>
+                    <li>Water Bottle</li>
+                    <li>Reading Light</li>
+                    <li>GPS Tracking</li>
+                    <li>Blanket & Pillow (AC Buses)</li>
+                    <li>Clean & Sanitized Coach</li>
+                    <li>Emergency Contact Support</li>
+                </div> -->
+                <div class="poerty_para">
+                    <p>Wheels that roll through night and day,<br>
+                        Carrying dreams along the way.<br>
+                        A gentle ride, a window view,<br>
+                        Each mile brings a moment new.</p>
+                </div>
+                <div class="tearm_cond">
+                    <h2>Terms and Conditions</h2>
+                    <p>1.Booking Confirmation:
+                        All bookings are subject to availability. A ticket is confirmed onlyafter successful payment and a confirmation 
+                        message is sent via SMS or email.</p>
+                    <p>2.Passenger Responsibility:
+                        Passengers must carry a valid ID proof and their ticket (printed or digital) during travel.</p>
+                    <p>3.Reporting Time:
+                        Passengers are advised to report at the boarding point at least 30 minutes prior to departure.</p>
+                    <p>4. Cancellation and Refund Policy:Cancellations are allowed up to 4 hours before departure with applicable cancellation charges.<br>No refund will be given for cancellations within 4 hours of departure.</p>
+                </div>
+                </div>
+                
+                <div class="booking_sheet_form_sec">
+                    <h3>Passenger Details</h3>
+                    <div class="form">
+                    <label>Full Name:</label>
+                    <input type="text" placeholder=" Enter Your full Name" id="pass_name">
+                    <label>Age</label>
+                    <input type="number" placeholder="Enter Your Age" id="pass_age">
+                    <label>Journey Origin:</label>
+                    <input type="text" placeholder="Where are your boarding from?" id="pass_bording">
+                    <label>Going Towards:</label>
+                    <input type="text" placeholder="Your Destination" id="pass_destination">
+                    <label>Travel Date:</label>
+                    <input type="date" id="travel_date">
+                     </div>
+                    <div class="button-group">
+                            <button type="submit" onclick="conform()">Confirm Booking</button>
+                           <a href="index.html">
+                           <button type="button" class="logout">Log Out</button></a> 
+                        </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    
+
+    </div>
+</body>
+</html>

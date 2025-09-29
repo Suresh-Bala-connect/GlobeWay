@@ -1,0 +1,58 @@
+.main_container{
+        width: 91%;
+    display: flex;
+    flex-wrap: wrap;
+    text-align: center;
+    background-color: #ffffff;
+    gap: 60px;
+    box-shadow: 0 9px 12px rgb(0 0 0 / 70%);
+    border-radius: 10px;
+    margin: 30px 20px 30px 66px;
+}
+.reg_form{
+    width: 40%;
+    margin-left: 60px;
+}
+.reg_form_para p{
+    font-style: italic;
+    font-size: 16px;
+    font-weight: bold;
+    color: #006780;
+}
+.full_name,.email,.password,.con_password{
+    margin: 9px 2px 19px 8px
+}
+input{
+     height: 20px;
+    width: 200px;
+    margin-bottom: 10px;
+    border: none;
+    border-bottom: 2px solid #4CAF50;
+    outline: none;
+    font-family: 'Times New Roman', Times, serif;
+}
+.fa{
+    position: relative;
+    margin-left: -30px;
+}
+.log_bt button,.reg_bt button{
+      background-color: #4CAF50; 
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background-color 0.3s ease, transform 0.2s ease;
+      margin-bottom: 20px;
+}
+.img_sec{
+    width: 40%;
+    text-align: center;
+}
+.img_sec img{
+  width: 399px;
+    height: 394px;
+    margin-top: 130px;
+    
+}

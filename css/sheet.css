@@ -1,0 +1,193 @@
+.sheet{
+    width: 90%;
+     /* border: 2px solid #c8e6c9; */
+     /* border: 2px solid #a5d6a7;  */
+     border: 2px solid #B0BEC5;
+    margin: 71px;
+     /* background-color: #f9f9f9; */
+     /* background-color: #f5f5f5; */
+     background-color: #f9f9f9;
+     border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+  .sheet_head h2 {
+    text-align: center;
+    margin-bottom: 30px;
+     /* color: #2e7d32; */
+      color: #546E7A; 
+    font-weight: 500;
+}
+.show_content{
+    display: flex;
+    flex-wrap: wrap;  
+}
+.sheet_selection > div {
+    flex: 1;
+}
+.sheet_selection{
+    display: flex;
+    flex-wrap: wrap;
+    width: 51%;
+    margin-left: 308px;
+}
+.sheet_selection button{
+    width: 92px;
+    height: 32px;
+    /* background-color: #FF9800; */
+    background-color: #FFAB91; /* light peach */
+    /* color: white; */
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    margin-bottom: 20px;
+    margin-right: 20px;
+    transition: background-color 0.3s ease;
+}
+.sheet_selection button:hover {
+    /* background-color: #F57C00; */
+     background-color: #FF8A65;
+}
+.upper_sheet{
+    display: flex;
+    flex-wrap: wrap;
+    margin-left: 196px;
+    margin-top: 25px;
+}
+.upper_text{
+    width: 10%;
+}
+.upper_text p{
+    transform: rotate(-90deg);
+    margin-top: 23px;
+    font-size: 21px;
+    color: #757575;
+}
+.upper_seat{
+    width: 70%;
+}
+.upper_seat_row3{
+     margin-top: 26px;
+}
+.upper_seat_row1 button,.upper_seat_row2 button
+,.upper_seat_row3 button{
+    width: 92px;
+    height: 32px;
+    /* background-color: #4CAF50;  */
+    background-color: #90CAF9;
+    /* color: white; */
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    margin-bottom: 20px;
+    margin-right: 20px;
+    transition: background-color 0.3s ease;
+}
+
+.lower_text{
+    width: 10%;
+}
+.lower_text p{
+    transform: rotate(-90deg);
+    margin-top: 23px;
+    font-size: 21px;
+     color: #757575;
+}
+.lower_seat{
+    width: 70%;
+}
+.lower_seat_row3{
+     margin-top: 26px;
+}
+.lower_seat_row1 button,.lower_seat_row2 button
+,.lower_seat_row3 button{
+    width: 92px;
+    height: 32px;
+     /* background-color: #2196F3; */
+     background-color: #CE93D8; 
+    /* color: white; */
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    margin-bottom: 20px;
+    margin-right: 20px;
+    transition: background-color 0.3s ease;
+}
+.lower_seat_row1 button:hover,
+.lower_seat_row2 button:hover,
+.lower_seat_row3 button:hover {
+     background-color: #BA68C8; 
+    transform: translateY(-1px);
+}
+.upper_seat_row1 button:hover,
+.upper_seat_row2 button:hover,
+.upper_seat_row3 button:hover {
+     background-color: #64B5F6; /* slightly darker sky blue */
+    transform: translateY(-1px);
+}
+
+.upper1{
+   display: none;
+  position: absolute;
+  bottom: 40px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #d2c1c1;
+  color: #fff;
+  padding: 6px 10px;
+  border-radius: 5px;
+  white-space: nowrap;
+  font-size: 14px;
+  z-index: 100;
+  box-shadow: 0 2px 6px rgba(176, 149, 149, 0.3);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.seat01{
+     position: relative;
+  display: inline-block;
+}
+.seat01:hover .upper1 {
+     display: block;
+  opacity: 1;
+}
+.upper1::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  border-width: 6px;
+  border-style: solid;
+  border-color: #333 transparent transparent transparent;
+}
+/* button{
+    
+    background-color: #4CAF50;
+    color: white;
+    padding: 14px 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+        margin-left: 149px;
+    width: 200px;
+    margin-top: 30px;
+} */
+.lg-logout {
+    background-color: #f44336;
+    padding: 6px 52px 9px 29px;
+    color: wheat;
+    border: 1px solid;
+    font-size: 16px;
+    font-weight: 400;
+}
+.lg-logout:hover {
+    background-color: #d32f2f;
+}
+.lg-button-group{
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}

@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking Details Form</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f5f7fa;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .main_container {
+            width: 100%;
+            padding: 20px;
+        }
+
+        .booking_form {
+            width: 90%;
+            max-width: 1200px;
+            margin: 40px auto;
+            background-color: #ffffff;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+            border-radius: 12px;
+            overflow: hidden;
+        }
+
+        .booking_sheet {
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+        .booking_sheet_img_sec {
+            width: 45%;
+            padding: 40px;
+            background-color: #f9f9f9;
+        }
+
+        .booking_sheet_img_sec h2 {
+            color: #2e8b57;
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 28px;
+        }
+
+        .booking_sheet_img_sec img {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+            margin: 20px 0;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .facelity {
+            margin: 25px 0;
+        }
+
+        .facelity h3 {
+            color: #2e8b57;
+            margin-bottom: 15px;
+        }
+
+        .facelity ul {
+            list-style-type: none;
+        }
+
+        .facelity li {
+            padding: 8px 0;
+            position: relative;
+            padding-left: 25px;
+        }
+
+        .facelity li:before {
+            content: "✓";
+            color: #2e8b57;
+            position: absolute;
+            left: 0;
+        }
+
+        .poerty_para {
+            margin: 30px 0;
+            padding: 20px;
+            background-color: #f0f8ff;
+            border-radius: 8px;
+            font-style: italic;
+            text-align: center;
+        }
+
+        .poerty_para p {
+            color: #555;
+            line-height: 1.8;
+        }
+
+        .tearm_cond {
+            margin-top: 30px;
+        }
+
+        .tearm_cond h2 {
+            color: #cc0000;
+            margin-bottom: 15px;
+            font-size: 22px;
+        }
+
+        .tearm_cond p {
+            font-size: 14px;
+            color: #555;
+            margin-bottom: 12px;
+            padding-left: 15px;
+            position: relative;
+        }
+
+        .tearm_cond p:before {
+            content: "•";
+            color: #cc0000;
+            position: absolute;
+            left: 0;
+        }
+
+        .booking_sheet_form_sec {
+            width: 55%;
+            padding: 40px;
+            background-color: #ffffff;
+        }
+
+        .booking_sheet_form_sec h3 {
+            margin-bottom: 30px;
+            color: #007bff;
+            text-align: center;
+            font-size: 24px;
+        }
+
+        .form {
+            width: 100%;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+
+        .form-group {
+            margin-bottom: 25px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: #444;
+        }
+
+        input {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            font-size: 16px;
+            transition: all 0.3s;
+        }
+
+        input:focus {
+            border-color: #4CAF50;
+            box-shadow: 0 0 0 3px rgba(76, 175, 80, 0.2);
+            outline: none;
+        }
+
+        .button-group {
+            display: flex;
+            gap: 15px;
+            margin-top: 30px;
+        }
+
+        button {
+            flex: 1;
+            background-color: #4CAF50;
+            color: white;
+            padding: 14px 20px;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        button:hover {
+            background-color: #388e3c;
+            transform: translateY(-2px);
+        }
+
+        button.logout {
+            background-color: #f44336;
+        }
+
+        button.logout:hover {
+            background-color: #d32f2f;
+        }
+
+        @media (max-width: 992px) {
+            .booking_sheet_img_sec,
+            .booking_sheet_form_sec {
+                width: 100%;
+            }
+            
+            .booking_sheet_img_sec {
+                border-bottom: 1px solid #eee;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .booking_form {
+                width: 95%;
+                margin: 20px auto;
+            }
+            
+            .booking_sheet_img_sec,
+            .booking_sheet_form_sec {
+                padding: 25px;
+            }
+            
+            .button-group {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="main_container">
+        <div class="booking_form">
+            <div class="booking_sheet">
+                <div class="booking_sheet_img_sec">
+                    <h2>You're Almost Done!</h2>
+                    <img src="https://via.placeholder.com/600x400?text=Bus+Image" alt="Comfortable Bus">
+                    
+                    <div class="facelity">
+                        <h3>Facilities:</h3>
+                        <ul>
+                            <li>Comfortable Pushback Seats</li>
+                            <li>Charging Point</li>
+                            <li>Water Bottle</li>
+                            <li>Reading Light</li>
+                            <li>GPS Tracking</li>
+                            <li>Blanket & Pillow (AC Buses)</li>
+                            <li>Clean & Sanitized Coach</li>
+                            <li>Emergency Contact Support</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="poerty_para">
+                        <p>Wheels that roll through night and day,<br>
+                            Carrying dreams along the way.<br>
+                            A gentle ride, a window view,<br>
+                            Each mile brings a moment new.</p>
+                    </div>
+                    
+                    <div class="tearm_cond">
+                        <h2>Terms and Conditions</h2>
+                        <p>Booking Confirmation:
+                            All bookings are subject to availability. A ticket is confirmed only after successful payment and a confirmation 
+                            message is sent via SMS or email.</p>
+                        <p>Passenger Responsibility:
+                            Passengers must carry a valid ID proof and their ticket (printed or digital) during travel.</p>
+                        <p>Reporting Time:
+                            Passengers are advised to report at the boarding point at least 30 minutes prior to departure.</p>
+                        <p>Cancellation and Refund Policy:
+                            Cancellations are allowed up to 4 hours before departure with applicable cancellation charges.
+                            No refund will be given for cancellations within 4 hours of departure.</p>
+                    </div>
+                </div>
+                
+                <div class="booking_sheet_form_sec">
+                    <h3>Passenger Details</h3>
+                    <div class="form">
+                        <div class="form-group">
+                            <label for="fullname">Full Name:</label>
+                            <input type="text" id="fullname" placeholder="Enter your full name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="age">Age:</label>
+                            <input type="number" id="age" placeholder="Enter your age" min="1" max="120" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="origin">Journey Origin:</label>
+                            <input type="text" id="origin" placeholder="Where are you boarding from?" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="destination">Going Towards:</label>
+                            <input type="text" id="destination" placeholder="Your destination" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="date">Travel Date:</label>
+                            <input type="date" id="date" required>
+                        </div>
+                        
+                        <div class="button-group">
+                            <button type="submit">Confirm Booking</button>
+                            <button type="button" class="logout">Log Out</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
